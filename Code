@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Manager</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            text-align: center;
+        }
+        .box {
+            background: white;
+            width: 320px;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 6px;
+        }
+        button {
+            padding: 8px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        h3 {
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div class="box">
+    <h2>🔐 Login</h2>
+    <input type="password" placeholder="Enter Master Password"><br>
+    <button>Login</button>
+</div>
+
+<!-- FORGOT PASSWORD -->
+<div class="box">
+    <h3>❓ Forgot Password</h3>
+    <p><b>Security Question:</b> What is your name?</p>
+    <input type="text" placeholder="Enter Answer"><br>
+    <p style="color: gray;">Hint: Kavita</p>
+    <button>Recover Password</button>
+</div>
+
+<!-- RESET PASSWORD -->
+<div class="box">
+    <h3>🔄 Reset Password</h3>
+    <input type="password" placeholder="Current Password"><br>
+    <input type="password" placeholder="New Password"><br>
+    <button>Reset Password</button>
+</div>
+
+<!-- PASSWORD MANAGER -->
+<div class="box">
+    <h2>Password Manager</h2>
+
+    <input type="text" placeholder="Website"><br>
+    <input type="text" placeholder="Username"><br>
+    <input type="password" placeholder="Password"><br>
+
+    <button>Generate Password</button>
+    <button>Save Password</button>
+</div>
+
+</body>
+</html>
